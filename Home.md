@@ -1,1 +1,1 @@
-Welcome to the automatic-api wiki!
+You are probably interested in the [[related projects]].
